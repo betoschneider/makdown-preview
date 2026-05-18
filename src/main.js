@@ -40,6 +40,13 @@ function hello() {
    - Sublista não ordenada
    - Outro subitem
 
+### Tabelas
+| Coluna 1 | Coluna 2 |
+|----------|----------|
+| Dado 1   | Dado 2   |
+| Dado 3   | Dado 4   |
+| Dado 5   | Dado 6   |
+
 > "A melhor maneira de prever o futuro é inventá-lo." - Alan Kay
 
 [Exemplo de Link](https://www.google.com)
