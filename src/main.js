@@ -47,9 +47,9 @@ function hello() {
 | Dado 3   | Dado 4   |
 | Dado 5   | Dado 6   |
 
-> "A melhor maneira de prever o futuro é inventá-lo." - Alan Kay
+> "Eu teria escrito uma carta mais curta, mas não tive tempo." - Blaise Pascal
 
-[Exemplo de Link](https://www.google.com)
+[Exemplo de Link](https://betoschneider.com)
 
 Boa escrita!
 `;
@@ -99,3 +99,15 @@ printBtn.addEventListener('click', () => {
   window.print();
 });
 
+// Collapse/Expand Editor Logic
+const collapseBtn = document.getElementById('collapse-btn');
+const editorPane = document.querySelector('.editor-pane');
+
+collapseBtn.addEventListener('click', () => {
+  const collapsed = editorPane.classList.toggle('collapsed');
+  const label = collapsed ? 'Expandir editor' : 'Recolher editor';
+
+  collapseBtn.setAttribute('aria-expanded', String(!collapsed));
+  collapseBtn.setAttribute('aria-label', label);
+  collapseBtn.setAttribute('title', label);
+});
